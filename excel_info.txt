@@ -1,0 +1,28 @@
+--- Unique Words ---
+Shape: (177509, 1)
+Columns: ['word']
+  word
+0   है
+1   तो
+
+--- Question 4 ---
+Shape: (46, 9)
+Columns: ['segment_url_link', 'Human', 'Model H', 'Model i', 'Model k', 'Model l', 'Model m', 'Model n', 'Unnamed: 8']
+                                                                                   segment_url_link                        Human                      Model H                      Model i                       Model k                        Model l                     Model m                      Model n Unnamed: 8
+0  https://storage.googleapis.com/testing_audio_for_josh/bcmk_TR/hindi/ch_1726922_866.16_868.20.wav  वही अपना खेती बाड़ी और क्या  वही अपना खेती बाड़ी और क्या   वही अपना खेती बाड़ी और क्या  वही अपना खेती बाड़ी और क्या?    वही अपना खेती बाड़ी और क्या  वही अपना खेतीबाड़ी और क्या  वही अपना खेती बाड़ी और क्या        NaN
+1    https://storage.googleapis.com/testing_audio_for_josh/bcmk_TR/hindi/ch_2052946_52.62_54.36.wav   मौनता का अर्थ क्या होता है   मौनता का अर्थ क्या होता है  मौनता का अर्थ क्या होता है?           मौन तागार थके होतई।  मोनता का अर्थ है क्या होता है    मोन ताका हर थक्या होताहए      मौनता का हर थका होता है        NaN
+
+--- FT Result ---
+Shape: (3, 2)
+Columns: ['Values are raw WER ratios (e.g., 0.30 = 30%)', 'Unnamed: 1']
+  Values are raw WER ratios (e.g., 0.30 = 30%) Unnamed: 1
+0                                        Model      Hindi
+1                   Whisper Small (Pretrained)       0.83
+
+--- FT Data ---
+Shape: (104, 7)
+Columns: ['user_id', 'recording_id', 'language', 'duration', 'rec_url_gcp', 'transcription_url_gcp', 'metadata_url_gcp']
+   user_id  recording_id language  duration                                                                                  rec_url_gcp                                                                                 transcription_url_gcp                                                                                 metadata_url_gcp
+0   245746        825780       hi       443  https://storage.googleapis.com/joshtalks-data-collection/hq_data/hi/967179/825780_audio.wav  https://storage.googleapis.com/joshtalks-data-collection/hq_data/hi/967179/825780_transcription.json  https://storage.googleapis.com/joshtalks-data-collection/hq_data/hi/967179/825780_metadata.json
+1   291038        825727       hi       443  https://storage.googleapis.com/joshtalks-data-collection/hq_data/hi/967179/825727_audio.wav  https://storage.googleapis.com/joshtalks-data-collection/hq_data/hi/967179/825727_transcription.json  https://storage.googleapis.com/joshtalks-data-collection/hq_data/hi/967179/825727_metadata.json
+
